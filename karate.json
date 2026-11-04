@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1789645103,
-      "filename": "lineage-18.1-2026091711-karate.zip",
-      "id": "98fe05692d5df2c81104f1c98db0980c6df9f90598171a9c5362c805973b2af2",
+      "datetime": 1793772406,
+      "filename": "lineage-18.1-2026110406-karate.zip",
+      "id": "d4e317be17e4480c437201bea8968f656d186d9989f29f918077954d28058470",
       "romtype": "UNOFFICIAL",
-      "size": 734951125,
-      "url": "https://github.com/Hackneyed-releases/karate/releases/download/2026091711/lineage-18.1-2026091711-karate.zip",
+      "size": 731616997,
+      "url": "https://github.com/Hackneyed-releases/karate/releases/download/2026110406/lineage-18.1-2026110406-karate.zip",
       "version": "18.1"
     }
   ]
